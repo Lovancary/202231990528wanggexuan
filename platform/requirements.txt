@@ -1,0 +1,6 @@
+gradio
+numpy
+pandas
+pillow
+scikit-image
+matplotlib

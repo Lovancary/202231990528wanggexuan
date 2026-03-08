@@ -1,0 +1,18 @@
+               precision    recall  f1-score   support
+
+  Normal cell     0.8591    0.8117    0.8347       616
+    Macrocyte     0.7222    0.6753    0.6980        77
+    Microcyte     0.5200    0.5909    0.5532        44
+   Spherocyte     0.9490    0.9200    0.9343       425
+  Target cell     0.9349    0.9278    0.9313       263
+  Stomatocyte     0.8635    0.9176    0.8897       255
+    Ovalocyte     0.7778    0.8434    0.8092       166
+     Teardrop     0.6389    0.7188    0.6765        32
+    Burr cell     0.8679    0.8762    0.8720       105
+  Schistocyte     0.8305    0.8167    0.8235       120
+uncategorised     1.0000    0.6250    0.7692        16
+  Hypochromia     0.6641    0.7909    0.7220       110
+
+     accuracy                         0.8511      2229
+    macro avg     0.8023    0.7929    0.7928      2229
+ weighted avg     0.8553    0.8511    0.8521      2229

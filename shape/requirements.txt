@@ -1,0 +1,7 @@
+numpy
+pillow
+pandas
+scikit-image
+scikit-learn
+matplotlib
+

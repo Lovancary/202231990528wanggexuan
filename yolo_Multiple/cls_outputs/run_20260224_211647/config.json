@@ -1,0 +1,15 @@
+{
+  "train_csv": "F:\\A专业相关\\毕业论文\\Final_Red_Blood_Cell_Platform\\yolo_Multiple\\cls_splits\\chula_points_csv\\train.csv",
+  "val_csv": "F:\\A专业相关\\毕业论文\\Final_Red_Blood_Cell_Platform\\yolo_Multiple\\cls_splits\\chula_points_csv\\val.csv",
+  "out_dir": "F:\\A专业相关\\毕业论文\\Final_Red_Blood_Cell_Platform\\yolo_Multiple\\cls_outputs\\run_20260224_211647",
+  "backbone": "resnet18",
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "num_workers": 4,
+  "seed": 42,
+  "patch_size_px": 128,
+  "img_size": 224,
+  "amp": true
+}

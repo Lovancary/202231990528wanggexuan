@@ -1,0 +1,15 @@
+                                              precision    recall  f1-score   support
+
+          SEGMENTED - Class 1 - Rounded RBCs     0.9123    0.9807    0.9453     17605
+            SEGMENTED - Class 2 - Ovalocytes     0.9325    0.9650    0.9485     20963
+       SEGMENTED - Class 3 - Fragmented RBCs     0.9937    0.9173    0.9540      2745
+  SEGMENTED - Class 4 - Two Overlapping RBCs     0.9744    0.9649    0.9696     12438
+SEGMENTED - Class 5 - Three Overlapping RBCs     0.9609    0.9636    0.9622      6395
+            SEGMENTED - Class 6 - Burr Cells     0.9432    0.9872    0.9647      3349
+             SEGMENTED - Class 7 - Teardrops     0.9193    0.9894    0.9531      3858
+          SEGMENTED - Class 8 - Angled Cells     0.9290    0.9301    0.9296      6781
+ SEGMENTED - Class 9 - Borderline Ovalocytes     0.9408    0.8126    0.8720     16087
+
+                                    accuracy                         0.9386     90221
+                                   macro avg     0.9451    0.9456    0.9443     90221
+                                weighted avg     0.9393    0.9386    0.9376     90221

@@ -1,0 +1,21 @@
+{
+  "src_root": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_shape/data",
+  "out_root": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_shape/datasets/rbc_deform_v1",
+  "seed": 42,
+  "ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.09999999999999995
+  },
+  "counts": {
+    "total_pairs": 9,
+    "train": 3,
+    "val": 3,
+    "test": 3,
+    "used_existing_splits": false
+  },
+  "names": [
+    "rbc_normal",
+    "rbc_stiff"
+  ]
+}

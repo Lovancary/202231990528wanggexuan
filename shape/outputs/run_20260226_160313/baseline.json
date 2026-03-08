@@ -1,0 +1,52 @@
+{
+  "normal_folder_keywords": [
+    "Class 1",
+    "Rounded"
+  ],
+  "dpi_features": [
+    "area",
+    "circularity",
+    "aspect_ratio",
+    "solidity",
+    "eccentricity",
+    "extent"
+  ],
+  "formula": {
+    "D": "sqrt(mean(z^2))",
+    "DPI": "1/(1+(D/S)^P)",
+    "z": "(x-mu)/sigma"
+  },
+  "mapping": {
+    "S": 3.0,
+    "P": 2.0
+  },
+  "counts": {
+    "normal_used": 1500
+  },
+  "baseline": {
+    "area": {
+      "mean": 860.49,
+      "std": 171.62938918883717
+    },
+    "circularity": {
+      "mean": 0.29219444780939785,
+      "std": 0.08793898714464997
+    },
+    "aspect_ratio": {
+      "mean": 1.0644415473488213,
+      "std": 0.046482247031879385
+    },
+    "solidity": {
+      "mean": 0.793763938215621,
+      "std": 0.060083980146554056
+    },
+    "eccentricity": {
+      "mean": 0.3186197379403274,
+      "std": 0.10580817699825451
+    },
+    "extent": {
+      "mean": 0.703338041681829,
+      "std": 0.1005779538823143
+    }
+  }
+}

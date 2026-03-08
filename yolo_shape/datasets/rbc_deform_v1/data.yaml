@@ -1,0 +1,8 @@
+path: F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_shape/datasets/rbc_deform_v1
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  0: rbc_normal
+  1: rbc_stiff

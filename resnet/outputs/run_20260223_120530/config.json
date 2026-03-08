@@ -1,0 +1,17 @@
+{
+  "train_csv": "F:\\A专业相关\\毕业论文\\Final_Red_Blood_Cell_Platform\\resnet\\outputs\\_prepared_splits\\all_data_20260223_114826\\train.csv",
+  "val_csv": "F:\\A专业相关\\毕业论文\\Final_Red_Blood_Cell_Platform\\resnet\\outputs\\_prepared_splits\\all_data_20260223_114826\\val.csv",
+  "out_dir": "F:\\A专业相关\\毕业论文\\Final_Red_Blood_Cell_Platform\\resnet\\outputs",
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "num_workers": 4,
+  "seed": 42,
+  "img_size": 224,
+  "max_train_samples": 0,
+  "max_val_samples": 0,
+  "backbone": "resnet18",
+  "pretrained": true,
+  "amp": true
+}

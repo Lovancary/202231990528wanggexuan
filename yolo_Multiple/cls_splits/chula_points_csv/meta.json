@@ -1,0 +1,27 @@
+{
+  "src_root": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_Multiple/data/Chula-RBC-12-Dataset-1.0",
+  "yolo_dataset_out": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_Multiple/datasets/chula_rbc_detect_rbc_box50",
+  "classes": [
+    "Normal cell",
+    "Macrocyte",
+    "Microcyte",
+    "Spherocyte",
+    "Target cell",
+    "Stomatocyte",
+    "Ovalocyte",
+    "Teardrop",
+    "Burr cell",
+    "Schistocyte",
+    "uncategorised",
+    "Hypochromia"
+  ],
+  "counts": {
+    "images_with_points": 589,
+    "points": 21054
+  },
+  "csvs": {
+    "train": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_Multiple/cls_splits/chula_points_csv/train.csv",
+    "val": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_Multiple/cls_splits/chula_points_csv/val.csv",
+    "test": "F:/A专业相关/毕业论文/Final_Red_Blood_Cell_Platform/yolo_Multiple/cls_splits/chula_points_csv/test.csv"
+  }
+}

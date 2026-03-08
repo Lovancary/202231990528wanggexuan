@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['rbc_normal', 'rbc_stiff']
+
+roboflow:
+  workspace: lovancairs-workspace
+  project: my-first-project-8uoat
+  version: 2
+  license: Private
+  url: https://app.roboflow.com/lovancairs-workspace/my-first-project-8uoat/2
